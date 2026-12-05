@@ -39,5 +39,5 @@ python3 main.py
 ## References
 - [Pro Git Book](https://git-scm.com/book/en/v2)
 - [GitHub Skills](https://skills.github.com/)
-- [Markdown Guide](https://www.markdowngide.org) 
+- [Markdown Guide]- [CSE103 Lab — LAB3](https://github.com/codevista9/cse103-lab-LAB3)
 
