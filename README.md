@@ -41,3 +41,36 @@ python3 main.py
 - [GitHub Skills](https://skills.github.com/)
 - [Markdown Guide]- [CSE103 Lab — LAB3](https://github.com/codevista9/cse103-lab-LAB3)
 
+CSE103 Lab - Developer Portfolio
+
+Overview
+
+This repository contains my Beginner Developer Ecosystem Portfolio for the CSE103 course. It demonstrates the technical skills and knowledge gained throughout the semester.
+
+Repository
+
+The repository includes the following sections:
+
+- Linux: System profile and Linux command outputs.
+- ShellScripts: Bash automation scripts and their outputs.
+- API: Python API interaction script and JSON response.
+- Portfolio: Professional resume and learning roadmap.
+- Screenshots: Supporting screenshots of completed work.
+
+Skills Demonstrated
+
+- Linux commands and system documentation.
+- Bash scripting and automation.
+- Git and GitHub collaboration.
+- Python programming.
+- API interaction and JSON handling.
+- Markdown documentation.
+- Professional portfolio development.
+
+Learning Outcomes
+
+Through this project, I gained practical experience with Linux, Python, GitHub, APIs, and technical documentation.
+
+Conclusion
+
+This portfolio represents my learning progress and practical skills developed during the CSE103 course.

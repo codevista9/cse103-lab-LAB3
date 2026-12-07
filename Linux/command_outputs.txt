@@ -1,0 +1,64 @@
+# Linux Command Outputs
+
+## Current User
+yashika
+
+## Current Directory
+/home/yashika/cse103_lab/LAB3/my_first_repo
+
+## Kernel Information
+Linux LAPTOP-OPC0S66A 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+
+## Date
+Mon Dec  7 05:51:48 UTC 2026
+
+## Disk Usage
+Filesystem      Size  Used Avail Use% Mounted on
+none            2.9G     0  2.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            2.9G  4.0K  2.9G   1% /mnt/wsl
+drivers         476G  108G  369G  23% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.7G  955G   1% /
+none            2.9G   32K  2.9G   1% /mnt/wslg
+none            2.9G     0  2.9G   0% /usr/lib/wsl/lib
+rootfs          2.9G  3.4M  2.9G   1% /init
+none            2.9G  528K  2.9G   1% /run
+none            2.9G     0  2.9G   0% /run/lock
+none            2.9G     0  2.9G   0% /run/shm
+none            2.9G   80K  2.9G   1% /mnt/wslg/versions.txt
+none            2.9G   80K  2.9G   1% /mnt/wslg/doc
+C:\             476G  108G  369G  23% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.9G     0  2.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           579M   12K  579M   1% /run/user/1000
+
+## Memory
+               total        used        free      shared  buff/cache   available
+Mem:           5.6Gi       517Mi       5.1Gi       4.1Mi       212Mi       5.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+## Directory Listing
+total 112
+drwxr-xr-x 9 yashika yashika  4096 Dec  7 05:42 .
+drwxr-xr-x 3 yashika yashika  4096 Nov 15 03:51 ..
+drwxr-xr-x 7 yashika yashika  4096 Dec  7 05:45 .git
+-rw-r--r-- 1 yashika yashika    24 Nov 15 04:15 .gitignore
+drwxr-xr-x 2 yashika yashika  4096 Dec  7 05:40 API
+-rw-r--r-- 1 yashika yashika    65 Nov 17 18:24 CHANGELOG.md
+drwxr-xr-x 2 yashika yashika  4096 Dec  7 05:51 Linux
+-rw-r--r-- 1 yashika yashika   536 Nov 21 17:14 MARKDOWN_GUIDE.md
+drwxr-xr-x 2 yashika yashika  4096 Dec  7 05:40 Portfolio
+-rw-r--r-- 1 yashika yashika  1278 Dec  7 05:40 README.md
+drwxr-xr-x 2 yashika yashika  4096 Dec  7 05:40 Screenshots
+drwxr-xr-x 2 yashika yashika  4096 Dec  7 05:40 ShellScripts
+drwxr-xr-x 3 yashika yashika  4096 Dec  5 06:23 lab4
+-rw-r--r-- 1 yashika yashika    69 Nov 21 16:55 main.py
+-rwxr-xr-x 1 yashika yashika 45901 Dec  5 06:23 my resume .pdf.pdf
+-rw-r--r-- 1 yashika yashika  5645 Nov 22 10:37 users.json
+
+## Processes
+    PID TTY          TIME CMD
+    343 pts/0    00:00:00 bash
+   1270 pts/0    00:00:00 ps
